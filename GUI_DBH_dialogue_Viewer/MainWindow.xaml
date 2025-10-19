@@ -1,0 +1,32 @@
+﻿<Window x:Class="GUI_DBH_dialogue_Viewer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GUI_DBH_dialogue_Viewer"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Label Content="DBH dialogue viewer" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+        <Button Content="View sorted list" HorizontalAlignment="Left" Margin="10,42,0,0" VerticalAlignment="Top" Width="115" Click="Sort_Click"/>
+        <ComboBox Name="ClassComboBox"
+              Margin="10,112,675,292"
+              Height="30"
+              IsEnabled="False"
+              SelectionChanged="ClassComboBox_SelectionChanged" />
+
+        <Button Content="Sort by Type" HorizontalAlignment="Left" Margin="10,78,0,0" VerticalAlignment="Top" Width="115" Click="Button_Click"/>
+        <TextBox
+    Name="LargeTextBox"
+    Margin="140,42,10,10"
+    VerticalAlignment="Top"
+    AcceptsReturn="True"
+    VerticalScrollBarVisibility="Auto"
+    HorizontalScrollBarVisibility="Auto"
+    TextWrapping="Wrap"
+    FontFamily="Consolas"
+    FontSize="14"
+    />
+
+    </Grid>
+</Window>
